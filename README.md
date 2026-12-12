@@ -121,7 +121,7 @@ Through this project, I gained practical experience in:
 - Improve model accuracy through feature engineering.
 - Develop a simple web application for predicting exam scores.
 
-**Author:** Your Name
+**Author:** Rishitha Vemishetti
 
 **Project Type:** Beginner Machine Learning Project
 
